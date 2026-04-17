@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,The description contains specific keywords such as 'pothole'.,
+PM-202402,Pothole,Urgent,"The description contains specific keywords such as 'child, school, pothole'.",
+PM-202406,Flooding,Standard,The description contains specific keywords such as 'flood'.,
+PM-202408,Other,Standard,"The description contains specific keywords such as 'flood, drain, blocked'.",NEEDS_REVIEW
+PM-202410,Streetlight,Standard,"The description contains specific keywords such as 'streetlight, light'.",
+PM-202411,Streetlight,Urgent,"The description contains specific keywords such as 'hazard, streetlight, light'.",
+PM-202413,Waste,Standard,The description contains specific keywords such as 'garbage'.,
+PM-202418,Noise,Standard,The description contains specific keywords such as 'music'.,
+PM-202419,Road Damage,Standard,"The description contains specific keywords such as 'crack, surface'.",
+PM-202420,Other,Urgent,The description contains specific keywords such as 'injury'.,NEEDS_REVIEW
+PM-202427,Flooding,Standard,The description contains specific keywords such as 'flood'.,
+PM-202428,Waste,Standard,The description contains specific keywords such as 'dead animal'.,
+PM-202430,Other,Standard,"The description contains specific keywords such as 'light, heritage'.",NEEDS_REVIEW
+PM-202433,Waste,Standard,The description contains specific keywords such as 'waste'.,
+PM-202446,Other,Urgent,The description contains specific keywords such as 'fell'.,NEEDS_REVIEW
